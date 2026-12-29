@@ -16,8 +16,9 @@ still warm — instead of a generic apology.
 ## How it works
 
 `main.py` holds the drafts the keys argued over (a generic apology, the
-spare-key-under-the-mat angle, the loose-change angle, and two versions of
-the relationship angle), scores each one for first-person-plural voice,
+spare-key-under-the-mat angle, the loose-change angle, a lanyard
+complaint, and two versions of the relationship angle), scores each one
+for first-person-plural voice,
 concrete everyday detail, and one-sentence discipline within the
 1–200 character gate, and writes the winning sentence to
 `/output/entry.txt`. Run locally, it falls back to `./entry.txt`; an

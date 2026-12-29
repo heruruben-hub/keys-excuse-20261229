@@ -20,6 +20,8 @@ DRAFTS = [
     "We saw you pat every pocket twice and nod like you'd checked, so we stayed in to see whether the spare under the mat still loves you.",
     # The loose-change angle: everyday detail, softer punchline.
     "We didn't lock you out, we locked ourselves in for one quiet evening without being jangled against your loose change every time you sit down.",
+    # The lanyard angle: true, but the joke is only a complaint.
+    "We spend all day on a lanyard getting sat on in traffic, so tonight the kitchen counter is ours and the door stays shut.",
     # The relationship angle: keys are literally the only ones who open up.
     # Sharpened after a read-through: "phone charger" is the charger the
     # keys actually fight over, and the martabak being still warm is the
@@ -32,7 +34,7 @@ DRAFTS = [
 # Concrete everyday details a real set of keys would actually know about.
 EVERYDAY_DETAILS = [
     "pocket", "spare", "mat", "loose change", "sofa", "charger",
-    "martabak", "rendang", "lanyard", "kitchen counter",
+    "martabak", "rendang", "lanyard", "kitchen counter", "traffic",
 ]
 
 # Words that mark an excuse as generic - the judge marks these down.
